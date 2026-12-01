@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Jesse Bakenhus 👋
 
 - 🌱 I’m currently studying data science
 - 📫 How to reach me: jesse.bakenhus@study.hs-duesseldorf.de
